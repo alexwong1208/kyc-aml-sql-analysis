@@ -2,9 +2,15 @@
 
 ## Overview
 
-A self-directed data analysis project simulating a Know-Your-Customer (KYC) / Anti-Money-Laundering (AML) monitoring scenario, built to apply SQL and Excel skills to a realistic compliance dataset.
+This is a self-directed data analysis project designed to demonstrate practical SQL and Excel skills using a simulated KYC/AML dataset. The project focuses on querying relational data, checking data quality, identifying patterns, and producing clear summaries that could support operational or compliance decision-making.
 
-Using a background in KYC/CDD and financial crime compliance (4+ years, Hong Kong banking sector), this project demonstrates how SQL and Excel can be used to identify risk patterns, flag accounts for enhanced due diligence, and summarize findings for a compliance team.
+The dataset includes customer, transaction, and case review tables to simulate a realistic environment where information from multiple sources needs to be joined, checked, and analysed. The aim of the project is not only to identify risk-related patterns, but also to show core data analysis skills such as data extraction, cleaning, validation, aggregation, and reporting.
+
+Skills Demonstrated
+SQL querying, joins, aggregation, CTEs, CASE statements, and window functions Excel formulas, PivotTables, validation, and cross-checking. Multi-source data review and structured analysis. Turning fragmented records into clear summaries and usable insights
+
+Why I Built This
+I created this project as part of my transition from operations and compliance work into data analytics. It combines my experience working with structured records, discrepancies, and reporting in regulated environments with hands-on SQL and Excel analysis.
 
 ## Dataset
 
