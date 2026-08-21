@@ -7,9 +7,10 @@ This is a self-directed data analysis project designed to demonstrate practical 
 The dataset includes customer, transaction, and case review tables to simulate a realistic environment where information from multiple sources needs to be joined, checked, and analysed. The aim of the project is not only to identify risk-related patterns, but also to show core data analysis skills such as data extraction, cleaning, validation, aggregation, and reporting.
 
 Skills Demonstrated
-SQL querying, joins, aggregation, CTEs, CASE statements, and window functions Excel formulas, PivotTables, validation, and cross-checking. Multi-source data review and structured analysis. Turning fragmented records into clear summaries and usable insights
+*SQL querying, joins, aggregation, CTEs, CASE statements, and window functions *Excel formulas, PivotTables, validation, and cross-checking *Multi-source data review and structured analysis *Turning fragmented records into clear summaries and usable insights
 
 Why I Built This
+
 I created this project as part of my transition from operations and compliance work into data analytics. It combines my experience working with structured records, discrepancies, and reporting in regulated environments with hands-on SQL and Excel analysis.
 
 ## Dataset
